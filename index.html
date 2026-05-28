@@ -18,6 +18,9 @@
       --line: #d2d6e0;
       --surface: #FFFFFF;
       --purple-tint: #e6e2f8;
+      --link-blue: #1d4ed8;
+      --link-blue-dark: #1e3a8a;
+      --blue-tint: #dbeafe;
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; scroll-padding-top: 80px; }
@@ -32,10 +35,11 @@
     }
     h1, h2, h3 { font-family: 'Mada', sans-serif; margin: 0 0 12px; line-height: 1.25; color: var(--ink); }
     p, li { margin: 0 0 16px; }
-    a { color: var(--push-purple); text-decoration: underline; text-underline-offset: 2px; }
-    a:hover { color: var(--dark-purple); }
-    a:focus-visible { outline: 2px solid var(--push-purple); outline-offset: 2px; border-radius: 4px; }
-    main a { color: var(--push-purple); }
+    a { color: var(--link-blue); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: var(--link-blue-dark); }
+    a:focus-visible { outline: 2px solid var(--link-blue); outline-offset: 2px; border-radius: 4px; }
+    main a { color: var(--link-blue); }
+    main a:hover { color: var(--link-blue-dark); }
 
     .skip-link {
       position: absolute; left: -999px; top: 0;
@@ -106,9 +110,9 @@
     }
     .toc a:hover,
     .toc a:focus-visible {
-      color: #1d4ed8;
-      background: #dbeafe;
-      border-left-color: #1d4ed8;
+      color: var(--link-blue);
+      background: var(--blue-tint);
+      border-left-color: var(--link-blue);
     }
 
     article {
