@@ -23,7 +23,7 @@
       --blue-tint: #dbeafe;
     }
     *, *::before, *::after { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 80px; background: var(--surface); }
     body {
       margin: 0;
       font-family: 'Open Sans', system-ui, -apple-system, sans-serif;
@@ -32,7 +32,12 @@
       color: var(--ink);
       background: var(--clear);
       -webkit-font-smoothing: antialiased;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
     }
+    .layout, .simple-layout { flex: 1 0 auto; }
+    .site-footer { flex-shrink: 0; }
     h1, h2, h3 { font-family: 'Mada', sans-serif; margin: 0 0 12px; line-height: 1.25; color: var(--ink); }
     p, li { margin: 0 0 16px; }
     a { color: var(--link-blue); text-decoration: underline; text-underline-offset: 2px; }
@@ -200,7 +205,7 @@
       font-size: 13px;
     }
     .footer-links a:last-child { border-right: none; }
-    .footer-links a:hover { color: var(--push-purple); }
+    .footer-links a:hover { color: var(--link-blue); }
 
     @media (max-width: 860px) {
       .layout { grid-template-columns: 1fr; gap: 0; padding: 24px 16px 48px; }
@@ -388,10 +393,10 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-links">
-        <a href="/terms-conditions/">Terms & Conditions</a>
-        <a href="/privacy-policy/">Privacy Policy</a>
-        <a href="/ccpa/">CCPA</a>
-        <a href="/contact/">Contact Us</a>
+        <a href="https://info.thecashmint.com/terms-conditions/">Terms & Conditions</a>
+        <a href="https://info.thecashmint.com/privacy-policy/">Privacy Policy</a>
+        <a href="https://info.thecashmint.com/ccpa/">CCPA</a>
+        <a href="https://info.thecashmint.com/contact/">Contact Us</a>
       </div>
       <p>© 2026 TheCashMint.com. TheCashMint is supported by its users. When you click links on our site, we may earn an affiliate commission.</p>
     </div>
